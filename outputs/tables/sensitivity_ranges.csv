@@ -1,0 +1,5 @@
+Parameter,Current,"Plan (50, 25) stays optimal for",Found by sweep
+Petrol rider cost c1 (Rs/shift),720,up to Rs 964.29,500 - 964 (sweep limits 500-1100)
+EV rider cost c2 (Rs/shift),750,Rs 560.00 and above,560 - 1000 (sweep limits 450-1000)
+Forecast demand (orders),1250,350 - 1340 orders (same binding constraints; shadow price Rs 40/order valid),max serviceable demand = 1340
+EV orders per shift,14,below 18.75 orders/shift,EVs become the cheaper option above this productivity

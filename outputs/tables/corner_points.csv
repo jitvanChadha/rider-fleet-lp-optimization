@@ -1,0 +1,5 @@
+Point,x1,x2,Formed by,Z (Rs),Optimal?
+A,50.0,25.0,Order demand ∩ EV commitment,54750.0,Yes
+B,55.0,25.0,EV commitment ∩ Store capacity,58350.0,No
+C,40.0,40.0,Battery-swap slots ∩ Store capacity,58800.0,No
+D,38.33,40.0,Order demand ∩ Battery-swap slots,57600.0,No

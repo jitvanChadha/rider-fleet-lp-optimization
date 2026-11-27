@@ -1,0 +1,7 @@
+numpy
+scipy
+pandas
+matplotlib
+pulp>=4.0
+highspy
+playwright

@@ -1,0 +1,4 @@
+Item,PuLP (LP),PuLP (Integer),SciPy
+x1 - Petrol-bike riders,50.0,50.0,50.0
+x2 - EV-scooter riders,25.0,25.0,25.0
+Z - Total cost (Rs),54750.0,54750.0,54750.0

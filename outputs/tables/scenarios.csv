@@ -1,0 +1,11 @@
+Scenario,Status,Petrol riders x1,EV riders x2,Total cost Z (Rs),Change vs base (Rs),Cost per order (Rs)
+Base plan,Optimal,50.0,25.0,54750.0,0.0,43.8
+No EV commitment,Optimal,69.44,0.0,50000.0,-4750.0,40.0
+EV commitment raised to 40,Optimal,38.33,40.0,57600.0,2850.0,46.08
+EV share ≥ 50% policy,Optimal,39.06,39.06,57421.88,2671.88,45.94
+Petrol price +10%,Optimal,50.0,25.0,55350.0,600.0,44.28
+Battery-swap fee halved,Optimal,50.0,25.0,54375.0,-375.0,43.5
+EV productivity 16 orders/shift,Optimal,47.22,25.0,52750.0,-2000.0,42.2
+"Rain surge: 1,340 orders",Optimal,55.0,25.0,58350.0,3600.0,43.54
+"Rain surge: 1,450 orders",Infeasible,,,,,
+"Rain surge 1,450 + capacity 90",Optimal,61.11,25.0,62750.0,8000.0,43.28
